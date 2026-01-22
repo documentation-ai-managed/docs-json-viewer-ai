@@ -1,0 +1,110 @@
+---
+title: Changelog
+description: Track the latest updates, improvements, and bug fixes in JSON Viewer AI to stay informed about new features and enhancements.
+---
+
+## Recent Updates
+
+<Callout kind="info">
+  You receive automatic updates when using JSON Viewer AI online. Check this changelog regularly to understand new capabilities and improvements that enhance your JSON handling experience.
+</Callout>
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+## New Features
+
+- Added real-time JSON validation with error highlighting directly in the viewer.
+- Introduced search functionality to quickly find keys or values in large JSON structures.
+- Support for exporting beautified JSON as HTML, CSV, or YAML formats.
+
+## Improvements
+
+- Enhanced performance for files `>10MB` by optimizing the parsing engine.
+- Improved UI responsiveness with dark mode toggle and customizable themes.
+
+## Bug Fixes
+
+- Fixed collapse/expand issues in deeply nested arrays.
+- Resolved drag-and-drop upload failures on mobile devices.
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+## New Features
+
+- Tree view mode for hierarchical navigation of JSON objects.
+- Copy-to-clipboard buttons for individual nodes or entire formatted JSON.
+
+## Bug Fixes
+
+- Corrected syntax highlighting errors for escaped strings containing `{` or `}`.
+- Fixed validation crashes on malformed JSON with circular references.
+
+## Example Usage
+
+Paste this JSON to test the new tree view:
+
+````json
+{
+  "user": {
+    "id": 123,
+    "profile": {
+      "name": "Jane Doe",
+      "settings": {
+        "theme": "dark",
+        "notifications": true
+      }
+    }
+  },
+  "data": [1, 2, 3]
+}
+````
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+## New Features
+
+- Core JSON beautifier with 2-space, 4-space, and compact formatting options.
+- Built-in validator compliant with JSON Schema Draft 2020-12.
+- File upload support up to 5MB with drag-and-drop interface.
+
+## Breaking Changes
+
+- Removed legacy minify option; use compact mode instead.
+
+## Improvements
+
+- Added keyboard shortcuts: `Ctrl+B` to beautify, `Ctrl+V` to validate.
+</Update>
+
+## Upcoming Features
+
+<Columns cols={3}>
+  <Card title="Advanced Schema Validation" icon="shield" href="#schema-validation">
+    Integrate full JSON Schema support for custom validation rules.
+  </Card>
+  <Card title="Collaboration Mode" icon="users" href="#collaboration">
+    Real-time sharing and editing sessions for teams.
+  </Card>
+  <Card title="Plugin System" icon="puzzle" href="#plugins">
+    Extend functionality with community plugins.
+  </Card>
+</Columns>
+
+## Stay Updated
+
+Follow these steps to ensure you always use the latest version:
+
+<Steps>
+  <Step title="Bookmark Changelog" icon="bookmark">
+    Save this page for quick access to new releases.
+  </Step>
+  <Step title="Enable Notifications" icon="bell">
+    Turn on browser notifications for major updates.
+  </Step>
+  <Step title="Provide Feedback" icon="message-circle">
+    Share your suggestions via the feedback form in the app.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Join our Discord community for beta access to upcoming features and direct support from the team.
+</Callout>

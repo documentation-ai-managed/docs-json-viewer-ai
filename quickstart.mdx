@@ -1,0 +1,121 @@
+---
+title: Getting Started with JSON Viewer AI
+description: Follow these steps to quickly access and use the JSON Viewer AI tool to handle your first JSON file without any setup required.
+---
+
+## Overview
+
+JSON Viewer AI lets you view, validate, and beautify JSON data instantly in your browser. No downloads or accounts needed. You paste or upload JSON, and the tool displays it as a collapsible tree, checks for errors, and formats it neatly.
+
+<Callout kind="info">
+No prerequisites required. Use any modern web browser like Chrome, Firefox, or Safari. The tool works entirely client-side for privacy.
+</Callout>
+
+## Step-by-Step Guide
+
+Follow these steps to process your first JSON file.
+
+<Steps>
+  <Step title="Access the Tool" icon="globe">
+    Open your web browser and navigate to `https://jsonviewer.ai`.
+
+    The landing page shows a large input area and preview pane. Bookmark the page for quick access.
+  </Step>
+
+  <Step title="Input Your JSON" icon="upload">
+    Choose to paste JSON directly or upload a file.
+
+    <Tabs>
+      <Tab title="Paste JSON" icon="clipboard">
+        Copy your JSON data and paste it into the input box. For example:
+````json
+{
+  "user": {
+    "id": 123,
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "preferences": {
+      "theme": "dark",
+      "notifications": true
+    }
+  },
+  "orders": [
+    {"id": 1, "item": "Laptop"},
+    {"id": 2, "item": "Mouse"}
+  ]
+}
+````
+      </Tab>
+      <Tab title="Upload File" icon="file">
+        Click "Upload JSON File" and select a `.json` file from your device. The tool supports files up to 10MB.
+      </Tab>
+    </Tabs>
+  </Step>
+
+  <Step title="View the Structure" icon="eye">
+    The right pane shows a tree view of your JSON. Expand nodes by clicking arrows next to objects and arrays.
+
+    Search for keys using the top search bar. Colors differentiate strings (`"value"`), numbers (`123`), booleans (`true`), and nulls (`null`).
+  </Step>
+
+  <Step title="Validate and Beautify" icon="check-circle">
+    Click "Validate" to check for errors like missing commas or invalid syntax. Green indicates valid JSON.
+
+    Use "Beautify" to format it with proper indentation. Copy the output with the "Copy" button.
+  </Step>
+</Steps>
+
+## Realistic Example
+
+Try this API response from a user endpoint:
+
+<CodeGroup tabs="Invalid,Valid">
+````json
+{
+  "user": {
+    "id": 123
+    "name": "Jane Smith",  // Missing comma causes error
+    "email": "jane@example.com"
+  }
+}
+````
+````json
+{
+  "user": {
+    "id": 123,
+    "name": "Jane Smith",
+    "email": "jane@example.com"
+  }
+}
+````
+</CodeGroup>
+
+Validation highlights the missing comma in the invalid version.
+
+<Callout kind="tip">
+Save beautified JSON as a new file by copying and pasting into your editor. Use the "Minify" button to compact it for APIs.
+</Callout>
+
+## Next Steps
+
+<Columns cols={3}>
+  <Card title="Explore Features" icon="zap" href="/introduction">
+    Dive into advanced tree search, custom themes, and export options.
+  </Card>
+  <Card title="Handle Large Files" icon="database" href="#">
+    Learn tips for 1MB+ JSON with lazy loading.
+  </Card>
+  <Card title="Integrate with Tools" icon="link" href="#">
+    Embed viewer in apps or use via API.
+  </Card>
+</Columns>
+
+```mermaid
+graph LR
+    A[Open jsonviewer.ai] --> B[Input JSON]
+    B --> C[View Tree]
+    C --> D[Validate & Beautify]
+    D --> E[Copy Output]
+```
+
+You now handle JSON efficiently. Experiment with your own data!

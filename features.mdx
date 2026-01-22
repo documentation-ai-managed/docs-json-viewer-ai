@@ -1,0 +1,132 @@
+---
+title: Core Features of JSON Viewer AI
+description: Dive into the essential functionalities of JSON Viewer AI, from exploring complex JSON trees to customizing formatting for improved usability.
+---
+
+## Overview
+
+JSON Viewer AI simplifies working with JSON data through intuitive tools. You can paste any JSON directly into the viewer to explore its structure, catch errors instantly, format for readability, and search efficiently. These core features make handling complex data straightforward.
+
+<Columns cols={2}>
+  <Card title="Tree Navigation" icon="git-branch" href="#tree-navigation">
+    Expand and collapse nested objects and arrays with ease.
+  </Card>
+  <Card title="Validation" icon="check-circle" href="#validation">
+    Detect syntax errors and invalid structures automatically.
+  </Card>
+  <Card title="Beautify" icon="type" href="#beautify">
+    Transform minified JSON into readable, indented format.
+  </Card>
+  <Card title="Search" icon="search" href="#search">
+    Filter and highlight specific keys or values quickly.
+  </Card>
+</Columns>
+
+## Tree and Collapsed Views
+
+Navigate complex JSON structures using interactive tree views. Click to expand objects and arrays, revealing nested data without overwhelming the interface. Collapsed views hide details until needed, perfect for large datasets.
+
+<Steps>
+  <Step title="Paste Your JSON" icon="clipboard">
+    Enter your JSON data into the input area.
+  </Step>
+  <Step title="Expand Nodes" icon="chevron-down">
+    Click arrows next to objects or arrays to drill down.
+  </Step>
+  <Step title="Toggle Collapse" icon="maximize-2">
+    Use the collapse all button to compact the view.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Hold <kbd>Shift</kbd> while expanding to open multiple levels at once.
+</Callout>
+
+## JSON Validation
+
+Validate your JSON syntax in real-time. JSON Viewer AI highlights errors like missing commas, unmatched brackets, or invalid values, saving you debugging time.
+
+<Tabs>
+  <Tab title="Valid JSON" icon="check">
+    ```json
+    {
+      "user": {
+        "id": 123,
+        "name": "Jane Doe",
+        "email": "jane@example.com"
+      }
+    }
+    ```
+  </Tab>
+  <Tab title="Invalid JSON" icon="x-circle">
+    ```json
+    {
+      "user": {
+        "id": 123
+        "name": "Jane Doe",  // Missing comma here
+        "email": "jane@example.com"
+      }
+    }
+    ```
+  </Tab>
+</Tabs>
+
+Errors appear with line numbers and descriptions, such as `Expected ',' or '}'`.
+
+## Beautifying and Formatting
+
+Beautify minified JSON into a well-formatted, indented structure. Customize indentation (2 or 4 spaces) and line wrapping for your preferences.
+
+<CodeGroup tabs="Minified,Beautified">
+  ```json
+  {"api":{"users":[{"id":1,"name":"Alice","active":true},{"id":2,"name":"Bob","active":false}],"stats":{"total":2}}}
+  ```
+  ```json
+  {
+    "api": {
+      "users": [
+        {
+          "id": 1,
+          "name": "Alice",
+          "active": true
+        },
+        {
+          "id": 2,
+          "name": "Bob",
+          "active": false
+        }
+      ],
+      "stats": {
+        "total": 2
+      }
+    }
+  }
+  ```
+</CodeGroup>
+
+<Callout kind="info">
+  Beautified output is ready to copy-paste into code or documents.
+</Callout>
+
+## Searching and Filtering
+
+Search across your entire JSON tree to find keys, values, or patterns. Filters narrow results, highlighting matches in context.
+
+<Expandable title="Advanced Search Options" default-open="false">
+
+Use regex for precise matching:
+
+````json
+{
+  "logs": [
+    {"timestamp": "2024-01-01T10:00:00Z", "level": "error", "message": "Connection failed"},
+    {"timestamp": "2024-01-01T11:00:00Z", "level": "info", "message": "User logged in"}
+  ]
+}
+````
+
+Search for `{`error`}` to filter error logs only.
+
+</Expandable>
+
+These features work together seamlessly. Start with validation, beautify for clarity, then search as needed. Explore [quickstart](/quickstart) for hands-on setup.

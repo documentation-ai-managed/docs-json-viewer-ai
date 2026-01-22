@@ -1,0 +1,132 @@
+---
+title: Troubleshooting Common Issues
+description: Address potential problems in JSON Viewer AI, such as parsing errors or performance issues, with practical solutions and tips.
+---
+
+## Overview
+
+Encounter issues with JSON Viewer AI? This guide covers the most common problems, including invalid JSON input, large file handling, browser compatibility, and upload failures. Follow the structured solutions to get back to viewing and validating your data quickly.
+
+<Callout kind="tip">
+  Always start by checking the browser console for errors (press F12 or right-click > Inspect > Console). Clear your browser cache and reload the page before trying advanced fixes.
+</Callout>
+
+## Handling Invalid JSON Input
+
+JSON Viewer AI parses standard JSON, but malformed data causes errors. Common issues include missing quotes, trailing commas, or unescaped characters.
+
+Validate your JSON first using these examples:
+
+<CodeGroup tabs="Invalid,Valid">
+  ```json
+  {
+    "user": {
+      "name": "Alice",  // Missing closing quote on value? No, but trailing comma
+    },
+    "age": 30,
+  }
+  ```
+  ```json
+  {
+    "user": {
+      "name": "Alice"
+    },
+    "age": 30
+  }
+  ```
+</CodeGroup>
+
+<Steps>
+  <Step title="Copy your JSON">
+    Select and copy the raw JSON text from your source.
+  </Step>
+  <Step title="Paste into Viewer">
+    Paste into the input field. Look for red highlights on errors.
+  </Step>
+  <Step title="Fix errors">
+    Remove trailing commas, add missing quotes, or escape special characters like `"` with `\"`.
+  </Step>
+  <Step title="Re-validate">
+    Click "Beautify" or "Validate" to confirm. Green checkmark indicates success.
+  </Step>
+</Steps>
+
+## Managing Large JSON Files
+
+Files over 10MB can slow down parsing or crash the viewer. Optimize by following these steps.
+
+<Columns cols={2}>
+  <Card title="Reduce Size" icon="database" href="#">
+    Minify your JSON or remove unnecessary nested objects before uploading.
+  </Card>
+  <Card title="Chunk Data" icon="split" href="#">
+    Split large arrays into smaller files and view them separately.
+  </Card>
+  <Card title="Use Filters" icon="filter" href="#">
+    Apply search or collapse all nodes to focus on specific paths.
+  </Card>
+</Columns>
+
+## Browser-Specific Compatibility Fixes
+
+Some browsers handle large JSON or Web Workers differently. Use these tailored solutions.
+
+<Tabs>
+  <Tab title="Chrome/Edge" icon="chrome">
+    Disable extensions like ad blockers that interfere with local storage.
+
+    ```bash
+    chrome://extensions/ → Toggle off suspicious extensions → Reload JSON Viewer AI
+    ```
+
+    <Callout kind="alert">
+      Update to the latest version if parsing hangs on arrays `{>100k items}`.
+    </Callout>
+  </Tab>
+  <Tab title="Firefox" icon="firefox">
+    Increase content process limit for memory-intensive files.
+
+    ```bash
+    about:config → Search "processCount" → Set to 8 → Restart browser
+    ```
+
+  </Tab>
+  <Tab title="Safari" icon="safari">
+    Enable WebGL and experimental features.
+
+    ```bash
+    Develop menu → Experimental Features → Enable "Web Workers"
+    ```
+  </Tab>
+</Tabs>
+
+## Resolving Upload or Paste Failures
+
+Upload failures often stem from file size limits (50MB max) or clipboard issues. Paste failures occur with formatted text.
+
+<ExpandableGroup>
+  <Expandable title="Upload Troubleshooting" default-open="true">
+    Ensure your file is pure JSON (no BOM or extra whitespace). Try drag-and-drop instead of the file picker.
+
+    If issues persist:
+
+    | Issue                  | Solution                          |
+    |------------------------|-----------------------------------|
+    | File too large         | Compress or split the file        |
+    | Corrupted upload       | Use base64 encoding for transfer  |
+    | Network blocking       | Disable VPN or proxy temporarily  |
+  </Expandable>
+  <Expandable title="Paste Troubleshooting">
+    Clear clipboard history or use plain text paste (Ctrl+Shift+V).
+
+    Test with a small JSON like:
+
+    ````json
+    {"test": "value"}
+    ````
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="success">
+  If problems continue, share your JSON snippet (anonymized) via our feedback form at https://jsonviewer.ai/support.
+</Callout>

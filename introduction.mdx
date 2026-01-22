@@ -1,0 +1,101 @@
+---
+title: Introduction to JSON Viewer AI
+description: Discover JSON Viewer AI, a free online tool designed to simplify viewing, validating, and beautifying JSON data for better readability and error detection.
+---
+
+## Overview
+
+JSON Viewer AI offers a free online tool that helps you view, validate, and beautify JSON data effortlessly. You can paste any JSON structure into the viewer to explore nested objects, detect syntax errors instantly, and format it for optimal readability. This eliminates the hassle of manual parsing and makes handling complex APIs or configuration files straightforward.
+
+Whether you are a developer debugging API responses or a data analyst reviewing payloads, JSON Viewer AI streamlines your workflow with zero setup required.
+
+## Key Features
+
+Explore the core capabilities that make JSON Viewer AI indispensable:
+
+<Columns cols={3}>
+  <Card title="Interactive Viewing" icon="eye" href="/features/viewing">
+    Navigate through deeply nested JSON structures with collapsible trees. Click to expand or collapse nodes for focused inspection.
+  </Card>
+  <Card title="Real-Time Validation" icon="check-circle" href="/features/validation">
+    Instantly spot syntax errors, missing commas, or invalid types. Get clear error messages with line numbers for quick fixes.
+  </Card>
+  <Card title="One-Click Beautification" icon="sparkles" href="/features/beautify">
+    Transform minified JSON into beautifully indented, color-coded output. Copy the formatted version directly to your clipboard.
+  </Card>
+</Columns>
+
+These features save you hours compared to using command-line tools or basic text editors.
+
+## Benefits for Developers
+
+You gain several advantages when using JSON Viewer AI:
+
+- **Faster Debugging**: Visualize API responses from endpoints like `https://api.example.com/users` without installing software.
+- **Error Prevention**: Catch issues early, reducing production bugs from malformed JSON.
+- **Collaboration**: Share beautified JSON snippets that anyone can read instantly.
+- **No Limits**: Process large JSON files securely in your browser with no data storage.
+
+<Callout kind="tip">
+  Bookmark `https://jsonviewer.ai` for daily use—it's completely free with no sign-up required.
+</Callout>
+
+## Quick Start
+
+Get started in under a minute:
+
+<Steps>
+  <Step title="Paste Your JSON" icon="clipboard">
+    Copy any JSON data, such as an API response, and paste it into the input area.
+  </Step>
+  <Step title="View and Explore" icon="eye">
+    The tool automatically parses and displays a tree view. Expand nodes to inspect values.
+  </Step>
+  <Step title="Validate and Beautify" icon="wand-2">
+    Click "Validate" to check for errors or "Beautify" to format. Copy the result with one click.
+  </Step>
+</Steps>
+
+Here is a real-world example of transforming ugly JSON:
+
+<CodeGroup tabs="Original,Beautified">
+  ```json
+  {"user":{"id":1,"name":"Alice","emails":["alice@example.com"],"settings":{"theme":"dark","notifications":true}}}
+  ```
+  ```json
+  {
+    "user": {
+      "id": 1,
+      "name": "Alice",
+      "emails": ["alice@example.com"],
+      "settings": {
+        "theme": "dark",
+        "notifications": true
+      }
+    }
+  }
+  ```
+</CodeGroup>
+
+## Next Steps
+
+Ready to dive deeper? Choose your path:
+
+<Columns cols={2}>
+  <Card title="Quickstart Guide" icon="rocket" href="/quickstart">
+    Step-by-step instructions for advanced usage and tips.
+  </Card>
+  <Card title="Validation Details" icon="shield" href="/validation">
+    Learn about error types and best practices for clean JSON.
+  </Card>
+  <Card title="Beautification Options" icon="sparkles" href="/beautify">
+    Customize formatting rules and export formats.
+  </Card>
+  <Card title="FAQ" icon="help-circle" href="/faq">
+    Common questions and troubleshooting.
+  </Card>
+</Columns>
+
+<Callout kind="info">
+  All features work offline after initial load. Start viewing your JSON today!
+</Callout>

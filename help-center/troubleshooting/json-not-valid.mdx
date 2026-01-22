@@ -1,0 +1,26 @@
+---
+title: JSON Not Valid Error
+description: Fix errors when your JSON is not valid in Json Viewer AI.
+---
+
+## Symptoms
+- Error message: "Invalid JSON"
+- Beautify or validate fails
+
+## Causes
+- Missing curly braces or quotes
+- Extra or missing commas
+
+## Solution
+<Steps>
+  <Step title="Check for syntax errors">
+    ````json
+    // Example of a common mistake:
+    { "name": "Jane", "age": 25, } // <-- extra comma
+    ````
+  </Step>
+  <Step title="Validate JSON">
+    Use the **"Validate"** button to identify the error. 
+    The tool will highlight the problematic line.
+  </Step>
+</Steps>
